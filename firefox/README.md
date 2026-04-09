@@ -1,6 +1,6 @@
 # AI Web Translator (Firefox Extension)
 
-A Firefox extension that translates webpage text using AI models from the Pollinations API.
+A Firefox extension that translates webpage text using AI models from the [Pollinations AI](https://pollinations.ai/).
 
 ## Features
 
