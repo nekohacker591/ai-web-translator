@@ -85,7 +85,7 @@ async function forceTranslateForUrl(url) {
 
 async function listModels() {
   try {
-    const response = await fetch("https://gen.pollinations.ai/v1/models", {
+    const response = await fetch("https://gen.pollinations.ai/text/models", {
       method: "GET"
     });
     if (!response.ok) {
@@ -99,7 +99,7 @@ async function listModels() {
         ? payload
         : [];
     const models = raw
-      .map((item) => item?.id)
+      .map((item) => item?.name || item?.id)
       .filter((id) => typeof id === "string" && id.trim().length > 0)
       .filter((id) => {
         const lower = id.toLowerCase();
